@@ -1,0 +1,38 @@
+name: notifications
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_local_notifications: ^21.0.0
+  timezone: ^0.11.0
+  onesignal_flutter: ^5.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_native_splash: ^2.4.7
+
+flutter_native_splash:
+  color: "#0D1B2A"
+  image: assets/logo.jpeg
+  android: true
+  ios: true
+  web: true
+
+  android_12:
+    color: "#0D1B2A"
+    image: assets/logo.jpeg
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/logo.jpeg
